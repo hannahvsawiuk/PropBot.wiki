@@ -1,21 +1,3 @@
-<!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
-<head>
-  <meta charset="utf-8" />
-  <meta name="generator" content="pandoc" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
-  <title>Context and Background</title>
-  <style>
-      code{white-space: pre-wrap;}
-      span.smallcaps{font-variant: small-caps;}
-      span.underline{text-decoration: underline;}
-      div.column{display: inline-block; vertical-align: top; width: 50%;}
-  </style>
-  <!--[if lt IE 9]>
-    <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
-  <![endif]-->
-</head>
-<body>
 <h1 id="sec:context">Context and Background</h1>
 <p>The following document outlines the requirements, constraints, and operational conditions of the PropBot project. This project is being developed for the UBC Radio Science Lab (RSL) <span class="citation" data-cites="RSL"></span>.</p>
 <h2 id="background-ubc-radio-science-lab">Background: UBC Radio Science Lab</h2>
@@ -34,7 +16,7 @@
 </html>
 
 <h1 id="sec:goals">Goals</h1>
-<p>Traditional data collection for propagation measurements is a very lengthy and tedious process. Figure <a href="#fig:trad_collec" data-reference-type="ref" data-reference="fig:trad_collec">[fig:trad_collec]</a> is an example of a traditional collection session. Sessions differ greatly depending on the type of measurements, the number of points of interest (POI), the environment in which the measurements are being collected, and the proximity of the points of interest to each other. Often research campaigns involve collecting data for 9 hours a day.</p>
+<p>Traditional data collection for propagation measurements is a very lengthy and tedious process. The figure is an example of a traditional collection session. Sessions differ greatly depending on the type of measurements, the number of points of interest (POI), the environment in which the measurements are being collected, and the proximity of the points of interest to each other. Often research campaigns involve collecting data for 9 hours a day.</p>
 <figure>
 <img src="images/traditional_collection.png" alt="" /><figcaption>Example of traditional propagation measurement data collection</figcaption>
 </figure>
