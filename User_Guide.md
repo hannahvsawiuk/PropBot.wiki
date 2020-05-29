@@ -1,3 +1,4 @@
+## Table of Contents
 - [Mission Execution](#mission-execution)
   - [Setting up communication between multiple machines](#setting-up-communication-between-multiple-machines)
   - [Setting up the simulation computer](#setting-up-the-simulation-computer)
