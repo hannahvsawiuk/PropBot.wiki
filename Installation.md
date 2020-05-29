@@ -1,7 +1,3 @@
-# Installation
-
----
-
 ## Table of Contents
 
 - [Installation](#installation)
