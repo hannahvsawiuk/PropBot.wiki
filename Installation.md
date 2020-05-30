@@ -54,13 +54,13 @@ sudo apt-get install ros-kinetic-catkin python-catkin-tools
 
 ### Create the workspaces
 
-#### Cartographer workspace
+#### Third Party Packges workspace
 
-In your home directory, make the cartographer workspace directory
+In your home directory, make a workspace directory for the third party dependencies needed for Propbot
 
 ```bash
 cd ~/
-mkdir cartographer_ws
+mkdir propbot_3pp_ws
 ```
 
 #### Propbot workspace
@@ -95,7 +95,7 @@ Now that ROS has been installed, we need to start by building Google Cartographe
 The script to setup the custom version of Cartographer is in `vehicle_autonomy/scripts`. To run the setup for the `cartographer_ws`, run the following command:
 
 ```bash
-~/propbot_ws/src/PropBot/vehicle_autonomy/scripts/setup_cartographer_build.sh ~/cartographer_ws
+~/propbot_ws/src/PropBot/vehicle_autonomy/scripts/setup_third_party.sh propbot_3pp_ws
 ```
 
 If everything runs smoothly, you should see the following when the process finishes
@@ -126,7 +126,7 @@ To initialize the workspace and indicate that `propbot_ws` will be an extension 
 ```bash
 cd ~/propbot_ws
 catkin init
-catkin config --extend ../cartographer_ws/devel
+catkin config --extend ../propbot_3pp_ws/devel
 ```
 
 The `--extend` argument explicitly sets the workspace you want to extend. In this case, we want the packages in propbot to extend the custom cartographer setup.
