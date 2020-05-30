@@ -92,7 +92,7 @@ Now that ROS has been installed, we need to start by building Google Cartographe
 
 #### Run the custom Cartographer setup script
 
-The script to setup the custom version of Cartographer is in `vehicle_autonomy/scripts`. To run the setup for the `cartographer_ws`, run the following command:
+The script to setup the custom version of Cartographer is in `vehicle_autonomy/scripts`. To run the setup for the `propbot_3pp_ws`, run the following command:
 
 ```bash
 ~/propbot_ws/src/PropBot/vehicle_autonomy/scripts/setup_third_party.sh propbot_3pp_ws
